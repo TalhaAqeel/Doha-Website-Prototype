@@ -1,0 +1,366 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* TOPBAR */
+.topbar {
+    background-color: #333;
+    padding: 10px 5%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.top-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    margin-left: 15px;
+}
+
+.apply-btn {
+    background-color: #d4a017; /* Gold/Yellow color */
+    padding: 5px 15px;
+    border-radius: 4px;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo-box {
+    display: flex;
+    align-items: center;
+}
+
+.nav-logo {
+    height: 60px; /* Adjust based on your logo design */
+    margin-right: 15px;
+}
+
+.logo-text h2 {
+    font-size: 16px;
+    line-height: 1.2;
+    color: #004a99; /* Navy blue */
+}
+
+.logo-text p {
+    font-size: 12px;
+    color: #555;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a.active {
+    color: #004a99;
+    border-bottom: 2px solid #004a99;
+}
+
+/* HERO SECTION */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 400px; /* Height of your hero section */
+    overflow: hidden;
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Keeps image proportions while filling the area */
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4); /* Darkens the image so text pops */
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    z-index: 1;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* ABOUT SECTION LAYOUT */
+.about-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start; /* Aligns items to the top */
+    padding: 60px 8%;      /* Adjusts spacing on the sides */
+    gap: 50px;             /* Space between text and image */
+    background-color: #fff;
+}
+
+/* Left Side Text */
+.about-text {
+    flex: 2;               /* Takes up more space than the image */
+}
+
+.about-heading {
+    font-weight: bold;
+    font-size: 28px;
+    color: #004a99;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    line-height: 1.8;      /* Adjusts spacing to fit roughly 8 lines */
+    font-size: 16px;
+    color: #444;
+    text-align: justify;   /* Makes the paragraph look neat on the left */
+}
+
+/* Right Side Image Box */
+.about-image-box {
+    flex: 1;               /* Takes up less space */
+    text-align: center;
+}
+
+.square-wrapper {
+    width: 300px;          /* Fixed size for the square */
+    height: 300px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.side-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;     /* Ensures the image fills the square without stretching */
+}
+
+.image-name {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #333;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+/* Mobile Responsive Adjustments */
+@media (max-width: 768px) {
+    .about-container {
+        flex-direction: column; /* Stacks text on top of image for mobile */
+        text-align: center;
+    }
+    .square-wrapper {
+        margin: 0 auto;
+    }
+}
+/* MESSAGES LAYOUT */
+.messages-container {
+    padding: 60px 8%;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Create the Row structure */
+.message-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+    margin-bottom: 40px;
+}
+
+.message-text {
+    flex: 2;
+}
+
+.message-heading {
+    font-size: 28px;
+    font-weight: bold;
+    color: #111;
+    margin-bottom: 25px;
+}
+
+.message-text p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #666;
+    text-align: justify;
+    margin-bottom: 30px;
+}
+
+.blue-link {
+    color: #0077bc;
+    text-decoration: none;
+}
+
+/* BUTTON BELOW THE TEXT */
+.btn-read-more {
+    display: inline-block;
+    background-color: #0077bc;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    border-radius: 2px;
+}
+
+/* IMAGE AREA */
+.message-image-box {
+    flex: 1;
+    text-align: center;
+    max-width: 350px;
+}
+
+.profile-img {
+    width: 100%;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.name-blue {
+    color: #004a99;
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+.title-blue {
+    color: #004a99;
+    font-weight: bold;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+
+/* THE DIVIDER LINE WITH CIRCLE */
+.divider {
+    position: relative;
+    height: 1px;
+    background: #ddd;
+    margin: 60px 0;
+    text-align: center;
+}
+
+.divider span {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 20px;
+    height: 20px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 50%;
+}
+
+/* Mobile Responsive */
+@media (max-width: 900px) {
+    .message-row {
+        flex-direction: column;
+        align-items: center;
+    }
+    .message-image-box {
+        order: -1; /* Image above text on mobile */
+    }
+}
+
+/* ===== Vision Goals Full Images ===== */
+
+.vision-goals {
+    width: 100%;
+}
+
+/* Each Image Box */
+.vg-box {
+    position: relative;
+    width: 100%;
+    height: 350px;   /* Adjust height if needed */
+    overflow: hidden;
+}
+
+/* Image Full Width */
+.vg-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Dark Overlay */
+.vg-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Text Styling */
+.vg-overlay h2 {
+    color: white;
+    font-size: 40px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.contact-section {
+    background: #f2f2f2;
+    padding: 60px 8%;
+}
+
+#contactForm {
+    max-width: 900px;
+    margin: auto;
+}
+
+#contactForm input,
+#contactForm textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+}
+
+#contactForm textarea {
+    height: 140px;
+}
+
+#contactForm button {
+    background: #d32f2f;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#formMsg{
+    margin-top: 10px;
+    font-weight: bold;
+}
